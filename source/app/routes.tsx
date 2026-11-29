@@ -33,12 +33,15 @@ export function routeMetadata(locale: Locale, path: string): Metadata {
   else if (slug === 'library') { heading = 'Affordia Health Information'; description = 'Explore Affordia Health services, healthcare information, partner opportunities and important policies.'; }
   const documentLabel = { en:'Information', de:'Informationen', es:'Información', 'zh-CN':'资料', ru:'Информация', ar:'معلومات', fr:'Informations', bn:'তথ্য', hi:'जानकारी', 'pt-BR':'Informações', id:'Informasi', ko:'정보', ja:'情報', vi:'Thông tin' }[locale];
   const title = path === '/' ? `${t('Affordia Health')} | ${t('Affordable Healthcare Solutions Worldwide.')}` : doc ? `${t(heading)} | ${documentLabel} | ${t('Affordia Health')}` : slug === 'affordia-care' && page ? `${t(heading)} | ${t(page.title)} | ${t('Affordia Health')}` : `${t(heading)} | ${t('Affordia Health')}`;
+  // The library contains documents sharing summaries with other routes.
+  // Prefix the existing translated document title to make snippets specific.
+  const localizedDescription = doc ? `${t(heading)} — ${t(description)}` : t(description);
   const url = canonicalUrl(localizePath(locale, path));
   const languages = Object.fromEntries(locales.map(code => [code, canonicalUrl(localizePath(code, path))]));
   const image = path === '/' ? '/og.png' : page?.image?.replace('.webp', '.png');
-  return { title, applicationName: t('Affordia Health'), description: t(description), alternates: { canonical: url, languages: { ...languages, 'x-default': languages.en } },
-    openGraph: { title, description: t(description), url, siteName: t('Affordia Health'), locale: { en:'en_US', de:'de_DE', es:'es_ES', 'zh-CN':'zh_CN', ru:'ru_RU', ar:'ar_SA', fr:'fr_FR', bn:'bn_BD', hi:'hi_IN', 'pt-BR':'pt_BR', id:'id_ID', ko:'ko_KR', ja:'ja_JP', vi:'vi_VN' }[locale], type: doc ? 'article' : 'website', images: image ? [image] : [] },
-    twitter: { card: image ? 'summary_large_image' : 'summary', title, description: t(description), images: image ? [image] : [] },
+  return { title, applicationName: t('Affordia Health'), description: localizedDescription, alternates: { canonical: url, languages: { ...languages, 'x-default': languages.en } },
+    openGraph: { title, description: localizedDescription, url, siteName: t('Affordia Health'), locale: { en:'en_US', de:'de_DE', es:'es_ES', 'zh-CN':'zh_CN', ru:'ru_RU', ar:'ar_SA', fr:'fr_FR', bn:'bn_BD', hi:'hi_IN', 'pt-BR':'pt_BR', id:'id_ID', ko:'ko_KR', ja:'ja_JP', vi:'vi_VN' }[locale], type: doc ? 'article' : 'website', images: image ? [image] : [] },
+    twitter: { card: image ? 'summary_large_image' : 'summary', title, description: localizedDescription, images: image ? [image] : [] },
   };
 }
 
