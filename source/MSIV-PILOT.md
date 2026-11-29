@@ -9,6 +9,8 @@ $env:MSIV_ROOT = 'C:\path\to\msiv'
 $env:MSIV_REPORT_DIR = 'C:\path\to\private-reports'
 # Optional: $env:MSIV_PYTHON = 'C:\path\to\python.exe'
 npm run audit:msiv
+# Optional: run screening before creating the website build
+npm run build:msiv
 ```
 
 Each run writes a separate report folder. The command fails on incomplete catalogs, critical structural findings, inaccessible MSIV or changed inputs. It performs deterministic checks only; a clean run still says `HUMAN_REVIEW_REQUIRED`. It does not assert semantic accuracy, professional approval, pilot acceptance, or authorize publishing. Inspect reports and resolve their findings independently before any release decision. Never put patient or consultation data in the input or reports.

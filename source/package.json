@@ -10,7 +10,8 @@
     "build": "next build",
     "start": "vinext start",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
-    "audit:msiv": "node scripts/run-msiv-audit.mjs"
+    "audit:msiv": "node scripts/run-msiv-audit.mjs",
+    "build:msiv": "npm run audit:msiv && next build --webpack"
   },
   "dependencies": {
     "next": "16.2.6",
