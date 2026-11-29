@@ -165,7 +165,7 @@ export const consultationCopy: Record<Locale, FormCopy> = {
     services: ["医療と病院の連携", "目のケアと視力手術", "美容および審美的処置", "形成外科のコーディネート", "歯科治療とインプラント", "予防健康診断", "リハビリテーションと回復", "治療後および術後のリハビリテーション", "旅行、宿泊、医療物流", "保険関連事務補助", "その他の医療連携", "よくわかりません - 適切なオプションを見つけるのを手伝ってください"],
   },
  "vi": {
-    title: "Yêu cầu tư vấn miễn phí", intro: "Tư vấn ban đầu miễn phí là cuộc thảo luận giới thiệu với Afordia Health, không phải là cuộc hẹn khám bệnh hay tư vấn y tế. Không có tài khoản hoặc thanh toán được yêu cầu.",
+    title: "Yêu cầu tư vấn miễn phí", intro: "Tư vấn ban đầu miễn phí là cuộc thảo luận giới thiệu với Affordia Health, không phải là cuộc hẹn khám bệnh hay tư vấn y tế. Không có tài khoản hoặc thanh toán được yêu cầu.",
     warning: "Vui lòng không đưa các chẩn đoán, tiền sử bệnh, hồ sơ y tế hoặc thông tin sức khỏe nhạy cảm khác vào câu hỏi chung này.",
     name: "Tên đầy đủ", country: "Quốc gia cư trú", service: "Bạn đang tìm kiếm sự phối hợp như thế nào?", contacts: "Làm thế nào chúng tôi có thể liên lạc với bạn?", contact: "Phương thức liên hệ", type: "loại", value: "Chi tiết liên hệ", preferred: "Phương thức liên hệ ưa thích", add: "Thêm một phương thức liên hệ khác", remove: "Xóa phương thức liên hệ này",
     help: "Chúng tôi có thể giúp gì?", questions: "Câu hỏi hoặc điều bạn muốn chúng tôi giải thích", prompts: "Bạn có thể hỏi về nhà cung cấp, sự phối hợp, chi phí, sắp xếp thanh toán, đi lại, chỗ ở, hỗ trợ ngôn ngữ, quản lý bảo hiểm, phục hồi hoặc các bước tiếp theo.",

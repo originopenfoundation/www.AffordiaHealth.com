@@ -393,7 +393,7 @@ const copy: Record<Locale, Copy> = {
     ["何が必要かわからない場合はご連絡できますか?", "はい。一般的な言葉であなたの状況を説明していただければ、医学用語を必要とせずに次のステップについて話し合うことができます。"]
   ]},
  "vi": { heading: "Thông tin thêm về yêu cầu của bạn", items: [
-    ["Afordia Health có thể giúp đỡ ở đâu?", "Trọng tâm điều phối địa phương hiện tại của chúng tôi là Thẩm Dương, Trung Quốc. Hỏi chúng tôi về yêu cầu cá nhân của bạn; tính sẵn có và phạm vi phải được xác nhận."],
+    ["Affordia Health có thể giúp đỡ ở đâu?", "Trọng tâm điều phối địa phương hiện tại của chúng tôi là Thẩm Dương, Trung Quốc. Hỏi chúng tôi về yêu cầu cá nhân của bạn; tính sẵn có và phạm vi phải được xác nhận."],
     ["Tôi có thể liên lạc với bạn từ bên ngoài Trung Quốc không?", "Vâng. Khách hàng quốc tế có thể liên hệ với chúng tôi từ nước ngoài. Bạn không cần phải đi du lịch để bắt đầu cuộc trò chuyện giới thiệu."],
     ["Bạn có thể giúp tôi khám phá các bệnh viện ở Thẩm Dương không?", "Bạn có thể yêu cầu trợ giúp nghiên cứu các lựa chọn. Các phòng ban, chuyên môn, tính sẵn có và điều kiện khác nhau; nhà cung cấp xác nhận dịch vụ của mình."],
     ["Bạn có đưa ra quyết định y tế không?", "Không. Các bác sĩ lâm sàng độc lập có trình độ và nhà cung cấp dịch vụ chăm sóc sức khỏe đưa ra quyết định lâm sàng và cung cấp phương pháp điều trị."],
@@ -403,12 +403,12 @@ const copy: Record<Locale, Copy> = {
     ["Tôi có thể sử dụng bảo hiểm không?", "Bảo hiểm và thanh toán phụ thuộc vào chính sách và nhà cung cấp của bạn. Vui lòng xác minh các điều kiện trực tiếp với công ty bảo hiểm và nhà cung cấp có liên quan."],
     ["Điều gì xảy ra sau khi tôi viết thư cho bạn?", "Chúng tôi thảo luận về các yêu cầu của bạn và liệu có thể hỗ trợ hay không. Không gửi hồ sơ y tế hoặc thông tin sức khỏe nhạy cảm trong lần hỏi thăm chung đầu tiên của bạn."],
     ["Các dịch vụ ở Thổ Nhĩ Kỳ hiện có sẵn không?", "Thổ Nhĩ Kỳ và các khu vực khác có thể được xem xét để mở rộng trong tương lai. Chúng không nên được coi là hiện có sẵn."],
-    ["Sức khỏe Afordia là gì?", "Chúng tôi cung cấp tư vấn độc lập và điều phối dịch vụ. Chúng tôi không phải là bệnh viện, nhà cung cấp dịch vụ chăm sóc sức khỏe hoặc công ty bảo hiểm."],
+    ["Sức khỏe Affordia là gì?", "Chúng tôi cung cấp tư vấn độc lập và điều phối dịch vụ. Chúng tôi không phải là bệnh viện, nhà cung cấp dịch vụ chăm sóc sức khỏe hoặc công ty bảo hiểm."],
     ["Doanh nghiệp có trụ sở ở đâu?", "Địa chỉ bưu chính được liệt kê của chúng tôi là ở Nedožery-Brezany, Slovakia. Trọng tâm điều phối địa phương hiện tại của chúng tôi là Thẩm Dương, Trung Quốc."],
     ["Bạn có thể giúp điều phối một cuộc hẹn khám bệnh không?", "Bạn có thể yêu cầu chúng tôi nghiên cứu và điều phối một cuộc hẹn. Tính sẵn có và chấp nhận phải được nhà cung cấp xác nhận."],
     ["Tôi có thể so sánh các lựa chọn và hỏi về chi phí không?", "Bạn có thể yêu cầu chúng tôi nghiên cứu các lựa chọn sẵn có và điều kiện thực tế của chúng. Các nhà cung cấp xác nhận dịch vụ và phí của riêng họ."],
     ["Hạng III Hạng A nghĩa là gì?", "Đây là cách phân loại bệnh viện của Trung Quốc. Chỉ phân loại thôi không chứng minh được rằng một bộ phận cụ thể phù hợp với nhu cầu của bạn."],
-    ["Tư vấn ban đầu miễn phí có phải là một cuộc hẹn khám bệnh không?", "Không. Đây là cuộc thảo luận giới thiệu với Afordia Health về yêu cầu của bạn chứ không phải tư vấn y tế."],
+    ["Tư vấn ban đầu miễn phí có phải là một cuộc hẹn khám bệnh không?", "Không. Đây là cuộc thảo luận giới thiệu với Affordia Health về yêu cầu của bạn chứ không phải tư vấn y tế."],
     ["WhatsApp và WeChat có sẵn không?", "Vui lòng sử dụng liên hệ email hiển thị trên trang web này. Số nhận dạng nhắn tin trực tiếp đã được xác minh chưa được công bố."],
     ["Tôi sẽ nhận được phản hồi nhanh như thế nào?", "Hiện tại không có đảm bảo về thời gian phản hồi được nêu. Vui lòng liên hệ với chúng tôi qua email để thảo luận về yêu cầu của bạn."],
     ["Nếu bạn không thể sắp xếp một dịch vụ thì sao?", "Mỗi yêu cầu được đánh giá riêng lẻ. Nếu không thể hỗ trợ, chúng tôi sẽ thảo luận về tình hình thay vì hứa hẹn về kết quả."],

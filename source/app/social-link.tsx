@@ -9,7 +9,7 @@ const label: Record<Locale, string> = { en: 'Affordia Health on X', de: 'Affordi
  "id": "Affordia Kesehatan di X",
  "ko": "X의 아포디아 헬스",
  "ja": "X 上のアフォーディア ヘルス",
- "vi": "Afordia Health trên X"
+ "vi": "Affordia Health trên X"
 };
 export function SocialLink({ locale }: { locale: Locale }) {
   return <a href="https://x.com/AffordiaHealth" target="_blank" rel="noopener noreferrer" aria-label={label[locale]}><span aria-hidden="true">𝕏</span> {label[locale]}</a>;
