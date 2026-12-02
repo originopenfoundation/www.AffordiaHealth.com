@@ -1,5 +1,5 @@
 import { translator } from './i18n/catalog';
-import { localizePath, type Locale } from './i18n/locale';
+import { locales, localizePath, type Locale } from './i18n/locale';
 import Image from 'next/image';
 import { CtaBand, SiteFooter, SiteHeader } from './site-components';
 import { canonicalUrl } from './seo';
@@ -23,6 +23,7 @@ const organizationJsonLd = {
             url: canonicalUrl('/'),
             logo: canonicalUrl('/images/affordia-health-logo.png'),
             email: 'affordiahealth@gmail.com',
+            sameAs: ['https://x.com/AffordiaHealth'],
             areaServed: { '@type': 'City', name: 'Shenyang', containedInPlace: { '@type': 'AdministrativeArea', name: 'Liaoning, China' } },
             contactPoint: { '@type': 'ContactPoint', contactType: 'customer service', email: 'affordiahealth@gmail.com', availableLanguage: ['English', 'Chinese'] },
             description: 'Access high-quality healthcare in China with professional coordination, flexible services and reliable local support.',
@@ -40,7 +41,7 @@ const organizationJsonLd = {
             name: 'Affordia Health',
             url: canonicalUrl('/'),
             publisher: { '@id': `${canonicalUrl('/')}#organization` },
-            inLanguage: 'en',
+            inLanguage: [...locales],
         },
     ],
 };
@@ -50,7 +51,7 @@ export default function Home({ locale = 'en' }: {
     const t = translator(locale);
     const l = (href: string) => localizePath(locale, href);
     return (<><SiteHeader locale={locale} path="/"/><main id="main-content">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...organizationJsonLd, '@graph': organizationJsonLd['@graph'].map(item => ({ ...item, name: t('Affordia Health'), ...(item.description ? { description: t(item.description) } : {}), ...(item.inLanguage ? { inLanguage: locale, url: canonicalUrl(l('/')) } : {}) })) }) }}/>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...organizationJsonLd, '@graph': organizationJsonLd['@graph'].map(item => ({ ...item, name: t('Affordia Health'), ...(item.description ? { description: t(item.description) } : {}) })) }).replace(/</g, '\\u003c') }}/>
 
       <section className="home-hero">
         <div className="hero-collage" aria-label={t("Affordia Health support")}>
