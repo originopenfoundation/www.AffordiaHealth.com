@@ -1,0 +1,17 @@
+name: MSIV content advisory
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  content-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - name: Classify changes and require review
+        env:
+          MSIV_BASE_COMMIT: ${{ github.event.pull_request.base.sha || github.sha }}
+        run: node source/scripts/release-guard.mjs
